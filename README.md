@@ -1,26 +1,35 @@
-# Hi, I'm Joseph
+# What's up, I'm Joseph
 
 ![Profile Views](https://komarev.com/ghpvc/?username=JosephMusenge&color=blue&style=flat)
 
-I'm a student at Rust College, double-majoring in computer science and mathematics. I just love solving problems, and software engineering has allowed me to explore more problems to solve and to innovate.
+**working on:**
+- speech + retrieval for zambian languages - voice-note dictation and recall in bemba and chinyanja
+- regularization at small scale - testing whether dropout matters more as training data shrinks
+- feature-selection stability - bootstrapping tcga prostate cancer data to measure how much "top gene" lists actually hold up
+- developer tooling - improving developer experiences
 
-I'm a **3x hackathon winner** at company hackathons like **JP Morgan** and **Hewlett-Packard (HP)**, and I've twice previously interned at **Microsoft**.
+**interested in:**
+- low-resource ml - speech recognition, code-switching, learning from small datasets
+- efficient ml - small and distilled models that run on cheap phones and limited hardware
+- agent memory - hybrid keyword + vector retrieval for names, dates and plans
+- ml infrastructure and distributed systems
 
-## What I'm Currently Up To
+now: cs & math @ rust college
 
-I'm exploring and building fullstack apps, developer tools, and infrastructure to accelerate how we build and ship software. Here's what I'm working on:
+next: incoming @
 
-- **Fullstack & Infra** – Building tools and systems with TypeScript, C#, and Docker
-- **Machine Learning** – Applying ML to solve real problems, not just tutorials
-- **Open Source** – Learning in public and shipping side projects like [git-secret-guard](https://github.com/JosephMusenge/git-secret-guard)
+prev: swe intern @ microsoft (policy admin, ai ops) · 3 hackathon wins
 
 ## Languages
 
 ![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jpmusenge&layout=compact&theme=dark&hide_border=true)
 
 ## Let's Connect
-
-For a quick response, DM me on [Instagram](https://www.instagram.com/_josephmusenge) or [LinkedIn](https://www.linkedin.com/in/joseph-musenge).
-
-For professional or collaboration opportunities: [joseph.musenge@rustcollege.edu](mailto:joseph.musenge@rustcollege.edu)
-
+<p>
+  <a href="https://josephmusenge.com" title="Website"><img src="./icons/website.svg" width="20" height="20" alt="Website"></a>&nbsp;&nbsp;
+  <a href="mailto:josephmusengep62@gmail.com" title="Email"><img src="./icons/email.svg" width="20" height="20" alt="Email"></a>&nbsp;&nbsp;
+  <a href="https://github.com/jpmusenge" title="GitHub"><img src="./icons/github.svg" width="20" height="20" alt="GitHub"></a>&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/joseph-musenge" title="LinkedIn"><img src="./icons/linkedin.svg" width="20" height="20" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://x.com/_josephmusenge" title="X"><img src="./icons/x.svg" width="20" height="20" alt="X"></a>&nbsp;&nbsp;
+  <a href="https://instagram.com/_josephmusenge" title="Instagram"><img src="./icons/instagram.svg" width="20" height="20" alt="Instagram"></a>
+</p>
