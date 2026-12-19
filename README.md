@@ -30,6 +30,6 @@ prev: swe intern @ microsoft (policy admin, ai ops) · 3 hackathon wins
   <a href="mailto:josephmusengep62@gmail.com" title="Email"><img src="./icons/email.svg" width="20" height="20" alt="Email"></a>&nbsp;&nbsp;
   <a href="https://github.com/jpmusenge" title="GitHub"><img src="./icons/github.svg" width="20" height="20" alt="GitHub"></a>&nbsp;&nbsp;
   <a href="https://linkedin.com/in/joseph-musenge" title="LinkedIn"><img src="./icons/linkedin.svg" width="20" height="20" alt="LinkedIn"></a>&nbsp;&nbsp;
-  <a href="https://x.com/_josephmusenge" title="X"><img src="./icons/x.svg" width="20" height="20" alt="X"></a>&nbsp;&nbsp;
+  <a href="https://x.com/jpmusenge" title="X"><img src="./icons/x.svg" width="20" height="20" alt="X"></a>&nbsp;&nbsp;
   <a href="https://instagram.com/_josephmusenge" title="Instagram"><img src="./icons/instagram.svg" width="20" height="20" alt="Instagram"></a>
 </p>
