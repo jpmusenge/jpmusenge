@@ -4829,8 +4829,8 @@
 <path d="M438.7 48H826.1" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="390" y="71" fill="#585b70" text-anchor="start">·</text>
 <text x="407" y="71" fill="#cba6f7" text-anchor="start">Uptime.GitHub:</text>
-<text x="966" y="71" fill="#a6e3a1" text-anchor="end">3 years, 4 months, 2 days</text>
-<path d="M541.5 68H723.3" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="966" y="71" fill="#a6e3a1" text-anchor="end">5 years, 8 months, 17 days</text>
+<path d="M541.5 68H713.9" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="390" y="91" fill="#585b70" text-anchor="start">·</text>
 <text x="407" y="91" fill="#cba6f7" text-anchor="start">Host:</text>
 <text x="966" y="91" fill="#a6e3a1" text-anchor="end">Rust College</text>
@@ -4893,18 +4893,18 @@
 <path d="M532.9 466H966" stroke="#585b70"/>
 <text x="390" y="491" fill="#585b70" text-anchor="start">·</text>
 <text x="407" y="491" fill="#cba6f7" text-anchor="start">Repos:</text>
-<text x="685" y="491" fill="#a6e3a1" text-anchor="end">24</text>
+<text x="685" y="491" fill="#a6e3a1" text-anchor="end">32</text>
 <path d="M466.8 488H657.3" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="708" y="491" fill="#585b70" text-anchor="start">·</text>
 <text x="725" y="491" fill="#cba6f7" text-anchor="start">Stars:</text>
-<text x="966" y="491" fill="#a6e3a1" text-anchor="end">12</text>
-<path d="M784.8 488H938.3" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="966" y="491" fill="#a6e3a1" text-anchor="end">0</text>
+<path d="M784.8 488H947.6" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="390" y="511" fill="#585b70" text-anchor="start">·</text>
 <text x="407" y="511" fill="#cba6f7" text-anchor="start">Commits:</text>
-<text x="685" y="511" fill="#a6e3a1" text-anchor="end">640</text>
+<text x="685" y="511" fill="#a6e3a1" text-anchor="end">492</text>
 <path d="M485.4 508H648.0" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="708" y="511" fill="#585b70" text-anchor="start">·</text>
 <text x="725" y="511" fill="#cba6f7" text-anchor="start">Followers:</text>
-<text x="966" y="511" fill="#a6e3a1" text-anchor="end">30</text>
-<path d="M822.1 508H938.3" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="966" y="511" fill="#a6e3a1" text-anchor="end">4</text>
+<path d="M822.1 508H947.6" stroke="#585b70" stroke-width="2" stroke-dasharray="2 7"/>
 </svg>
