@@ -1,0 +1,87 @@
+{
+  "username": "jpmusenge",
+  "sections": [
+    {
+      "title": "joseph@github",
+      "fields": [
+        {
+          "key": "OS",
+          "value": "macOS, Windows"
+        },
+        {
+          "key": "Uptime.GitHub",
+          "value": "{{uptime}}"
+        },
+        {
+          "key": "Host",
+          "value": "Rust College"
+        },
+        {
+          "key": "Kernel",
+          "value": "Computer Science & Math"
+        }
+      ]
+    },
+    {
+      "fields": [
+        {
+          "key": "Languages.Programming",
+          "value": "Python, TypeScript, C#, Swift"
+        },
+        {
+          "key": "Languages.Real",
+          "value": "English, Bemba, Nyanja, French (learning)"
+        }
+      ]
+    },
+    {
+      "fields": [
+        {
+          "key": "Now.Building",
+          "value": "Speech + retrieval for Bemba & Nyanja"
+        },
+        {
+          "key": "Now.Testing",
+          "value": "Dropout vs. data size (DistilBERT)"
+        },
+        {
+          "key": "Interests",
+          "value": "Low-resource ML, efficient ML, ML infra"
+        },
+        {
+          "key": "Hobbies.Outdoor",
+          "value": "Soccer, Tennis, Hiking, Running"
+        },
+        {
+          "key": "Hobbies.Indoor",
+          "value": "Calisthenics, Reading"
+        }
+      ]
+    },
+    {
+      "title": "- Contact",
+      "fields": [
+        {
+          "key": "Website",
+          "value": "josephmusenge.com"
+        },
+        {
+          "key": "Email",
+          "value": "josephmusengep62@gmail.com"
+        },
+        {
+          "key": "LinkedIn",
+          "value": "in/joseph-musenge"
+        },
+        {
+          "key": "X",
+          "value": "@jpmusenge"
+        },
+        {
+          "key": "Ins",
+          "value": "@_josephmusenge"
+        }
+      ]
+    }
+  ]
+}
